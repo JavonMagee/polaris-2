@@ -1,0 +1,13 @@
+{
+  "name": "polaris-2",
+  "version": "2.0.0",
+  "description": "Polaris 2: a Kalshi crypto prediction-market trading bot with tunable parameters and approval-gated self-improvement suggestions.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "check": "node --check src/index.js && node --check src/engine.js && node --check src/evolve.js && node --check src/strategy.js && node --check src/kalshi.js && node --check src/model.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT"
+}
