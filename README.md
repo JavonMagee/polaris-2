@@ -17,7 +17,7 @@ It is built to be **tuned by you, not by itself**:
 Open **Claude Code** (claude.ai/code, the desktop app, or `claude` in a terminal) in an empty folder and paste this prompt:
 
 ```text
-Set up the Polaris 2 Kalshi trading bot for me from https://github.com/OWNER/polaris-2.
+Set up the Polaris 2 Kalshi trading bot for me from https://github.com/JavonMagee/polaris-2.
 
 1. Clone the repo and read README.md and CLAUDE.md fully before doing anything else. Follow CLAUDE.md's rules for the whole session.
 2. Check that Node.js 22.13 or newer is installed; if it isn't, tell me how to install it.
@@ -29,12 +29,12 @@ Set up the Polaris 2 Kalshi trading bot for me from https://github.com/OWNER/pol
 7. Do not start trading, turn any desk live, switch to KALSHI_ENV=prod, raise limits, or approve any suggestion. Show me what you would do, and wait for me to say yes each time.
 ```
 
-Replace `OWNER` with the GitHub account that hosts this repo. Claude reads this README and `CLAUDE.md`, installs everything, and builds the dashboard with you.
+Claude reads this README and `CLAUDE.md`, installs everything, and builds the dashboard with you.
 
 **Want to build your own version instead of installing this one?** Use this prompt:
 
 ```text
-Read https://github.com/OWNER/polaris-2 (README.md, CLAUDE.md and everything in src/) to understand how Polaris 2 works.
+Read https://github.com/JavonMagee/polaris-2 (README.md, CLAUDE.md and everything in src/) to understand how Polaris 2 works.
 Then help me build my own Kalshi prediction-market bot based on it. Start by asking me which markets I want to trade, how much money I want to risk, and which parts I want to change.
 Keep the same safety rules: paper and demo first, hard risk limits, and self-improvement that only suggests changes until I approve them.
 ```
@@ -46,7 +46,7 @@ Keep the same safety rules: paper and demo first, hard risk limits, and self-imp
 Requires **Node.js 22.13+** (it uses the built-in `node:sqlite`; there are no npm dependencies).
 
 ```bash
-git clone https://github.com/OWNER/polaris-2.git
+git clone https://github.com/JavonMagee/polaris-2.git
 cd polaris-2
 cp .env.example .env          # then edit .env
 openssl rand -hex 24          # paste the result into POLARIS_TOKEN
